@@ -1,0 +1,29 @@
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.item {
+  background: #ffffff;
+  padding: 16px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.description {
+  font-weight: 500;
+}
+
+.amountIn {
+  color: #16a34a;
+  font-weight: bold;
+}
+
+.amountOut {
+  color: #dc2626;
+  font-weight: bold;
+}
